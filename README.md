@@ -3,8 +3,8 @@
 This is the **backend API** for the Smart Expense Tracker.  
 It provides RESTful endpoints to manage **incomes** and **expenses**, with full CRUD operations, filtering, and persistent storage in **MongoDB Atlas**.
 
-🌐 **Frontend (Live App):** https://<your-frontend>.vercel.app  
-⚙️ **Backend (API):** https://<your-backend>.onrender.com  
+🌐 **Frontend (Live App):** https://smart-expense-tracker-nine.vercel.app  
+⚙️ **Backend (API):** https://smart-expense-backend-n1u3.onrender.com  
 
 ---
 
